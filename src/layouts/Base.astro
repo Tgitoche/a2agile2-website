@@ -78,9 +78,9 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
           </div>
           <div class="stack" style="--gap:14px; flex-basis:320px; align-items:flex-start">
             <a class="btn btn--maize" href="/contact/">Write to the three of us</a>
-            <p>
-              {CONTACT.emails.map((e) => <><a href={`mailto:${e}`}>{e}</a><br /></>)}
-              <a href={CONTACT.phoneHref}>{CONTACT.phone}</a>
+            <p class="taplist">
+              {CONTACT.emails.map((e) => <a class="tap" href={`mailto:${e}`}>{e}</a>)}
+              <a class="tap" href={CONTACT.phoneHref}>{CONTACT.phone}</a>
             </p>
             <p class="small muted">A person answers. Eventually. See above.</p>
           </div>

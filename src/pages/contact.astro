@@ -19,10 +19,10 @@ const to = CONTACT.emails.join(',');
         Tell us what you are working on. One of the three of us will write back. If we are the wrong people, we usually
         know the right ones.
       </p>
-      <p>
-        {CONTACT.emails.map((e) => <><a class="strong" href={`mailto:${e}`}>{e}</a><br /></>)}
-        <a class="strong" href={CONTACT.phoneHref}>{CONTACT.phone}</a><br />
-        {CONTACT.place}
+      <p class="taplist">
+        {CONTACT.emails.map((e) => <a class="tap strong" href={`mailto:${e}`}>{e}</a>)}
+        <a class="tap strong" href={CONTACT.phoneHref}>{CONTACT.phone}</a>
+        <span>{CONTACT.place}</span>
       </p>
     </div>
 

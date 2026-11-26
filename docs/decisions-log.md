@@ -28,6 +28,7 @@ Newest at the bottom. Each line says who decided. The full design plan and the W
 - Home, "Agile was never the big package": the paragraph ends "What we teach is smaller and harder to kill." An "All still true in the age of AI" line was tried and cut the same day as too defensive. Tom's wording.
 - Home, Peer Mentoring card: now ends "It is how we run AI transformations now. Surprising nobody, it puts you in charge of change." Tom's wording and his claim.
 - Home, "Agile, as we mean it": a loop drawing sits beside the headline. Three stops: Guess, Ship, Find out. "Be wrong sooner" in the middle. Chosen over a rocking chair in motion and a weather vane.
+- Phone check, all five pages at 320, 360, 390 and 430 pixels wide: no sideways scrolling. Stand-alone links (addresses, phone, footer, "Also on the table") were made finger-sized. The shingle's second line went from 10 to 12 pixels.
 - The contact form opens the visitor's own email app. No server, nothing stored. A form that delivers by itself (as on TomMeloche.com) is a later choice.
 
 ## Sources for the facts on the site
