@@ -25,6 +25,7 @@ Newest at the bottom. Each line says who decided. The full design plan and the W
 - The Block M was asked for and is not used. It is the University of Michigan's own mark.
 - Build: Astro, as CeremonialSystems.com uses. Demo on Vercel for Helene and Tom Bellinson to review.
 - Home, third idea card: the line now ends "Ceremony helps."
+- Home, "Agile was never the big package": the paragraph now ends "What we have always taught is smaller and harder to kill. All still true in the age of AI." Tom's wording.
 - Home, Peer Mentoring card: now ends "It is how we run AI transformations now. Surprising nobody, it puts you in charge of change." Tom's wording and his claim.
 - The contact form opens the visitor's own email app. No server, nothing stored. A form that delivers by itself (as on TomMeloche.com) is a later choice.
 
