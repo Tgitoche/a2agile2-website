@@ -1,0 +1,19 @@
+---
+// Any address this site does not know lands here and is sent to the home page at once.
+// Known old Wix addresses are redirected earlier, in vercel.json.
+import Base from '../layouts/Base.astro';
+---
+
+<Base title="That page has retired">
+  <meta slot="head" http-equiv="refresh" content="0; url=/" />
+  <section class="wrap stack" style="--gap:20px; padding-block:72px 96px">
+    <p class="eyebrow">Page not found</p>
+    <h1 class="display--page">That page has retired. So have we, mostly.</h1>
+    <p class="lede measure">Taking you to the porch. If nothing happens, <a href="/">the front door is here</a>.</p>
+  </section>
+  <Fragment slot="closing" />
+</Base>
+
+<script is:inline>
+  location.replace('/');
+</script>

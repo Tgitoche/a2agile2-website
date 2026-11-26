@@ -1,0 +1,192 @@
+---
+import Base from '../layouts/Base.astro';
+import { BOOKS, ALSO, IDEAS, CLIENTS, CLIENTS_OPEN, PEOPLE } from '../data/site';
+---
+
+<Base>
+  <section class="wrap hero">
+    <div class="stack hero__copy">
+      <p class="eyebrow">Ann Arbor, Michigan. Mostly retired.</p>
+      <h1 class="display">Embrace change.</h1>
+      <p class="lede">
+        We are three friends who spent our careers teaching companies to do exactly that. These days we mostly work on
+        projects we love. For an interesting problem, we still say yes.
+      </p>
+      <div class="actions">
+        <a class="btn btn--blue" href="#projects">See what we are up to</a>
+        <a class="btn btn--line" href="#help">Ask us for help</a>
+      </div>
+    </div>
+    <div class="stack" style="--gap:14px">
+      <div class="chairs chairs--drawn">
+        <svg viewBox="0 0 140 142" role="img" aria-label="An empty rocking chair">
+          <g>
+            <path d="M42 96V30Q70 16 98 30V96"></path>
+            <path d="M56 30V96M70 24V96M84 30V96"></path>
+            <rect class="seat" x="34" y="96" width="72" height="12" rx="3"></rect>
+            <path d="M28 80H44M96 80H112M30 80V100M110 80V100"></path>
+            <path d="M40 108V132M100 108V132"></path>
+            <path d="M16 128Q70 150 124 128"></path>
+          </g>
+        </svg>
+        <svg viewBox="0 0 140 142" role="img" aria-label="An empty Adirondack chair">
+          <g>
+            <path class="back" d="M48 100L38 40Q70 8 102 40L92 100Z"></path>
+            <path d="M59 100L55 28M70 100V22M81 100L85 28"></path>
+            <rect class="seat" x="44" y="100" width="52" height="11" rx="3"></rect>
+            <rect class="seat" x="16" y="82" width="32" height="8" rx="3"></rect>
+            <rect class="seat" x="92" y="82" width="32" height="8" rx="3"></rect>
+            <path d="M24 90V140M116 90V140M48 111L44 140M92 111L96 140"></path>
+          </g>
+        </svg>
+        <svg viewBox="0 0 140 142" role="img" aria-label="An empty director's chair">
+          <g>
+            <path d="M44 28V96M96 28V96"></path>
+            <rect class="seat" x="44" y="34" width="52" height="24" rx="2"></rect>
+            <rect class="seat" x="38" y="92" width="64" height="10" rx="2"></rect>
+            <path d="M34 74H54M86 74H106"></path>
+            <path d="M42 102L98 138M98 102L42 138"></path>
+            <path d="M32 140H54M86 140H108"></path>
+          </g>
+        </svg>
+      </div>
+      <div class="chairs">
+        {PEOPLE.map((p) => <a href="/people/">{p.name}</a>)}
+      </div>
+      <p class="hero__caption muted small">Two Toms and a Helene. The chairs are empty because we are mostly retired.</p>
+    </div>
+  </section>
+
+  <section class="band band--surface">
+    <div class="wrap stack" style="--gap:40px">
+      <div class="stack measure">
+        <p class="eyebrow">Agile, as we mean it</p>
+        <h2 class="title">Agile was never the big package.</h2>
+        <p class="lede">
+          The frameworks got large. Then they got certified. Some of that is fading, and we are not sending flowers. Tom
+          taught Michigan's first public Agile class in 2002. Helene was in the room. What we have taught since is
+          smaller and harder to kill.
+        </p>
+      </div>
+      <div class="grid">
+        {
+          IDEAS.map((idea) => (
+            <div class="card">
+              <h3>{idea.title}</h3>
+              <p>{idea.copy}</p>
+            </div>
+          ))
+        }
+      </div>
+      <p class="lede measure">Now the teams include machines. The three ideas hold. They just run faster.</p>
+    </div>
+  </section>
+
+  <section class="band" id="projects">
+    <div class="wrap stack" style="--gap:40px">
+      <div class="stack measure">
+        <p class="eyebrow">What we are up to</p>
+        <h2 class="title">Each idea got its own address. They meet here.</h2>
+      </div>
+      <div class="grid" style="--min:280px; --gap:32px">
+        {
+          BOOKS.map((b) => (
+            <div class="book">
+              <a class="book__shelf" href={b.href}>
+                <img src={b.cover} alt={b.alt} loading="lazy" />
+              </a>
+              <h3>{b.title}</h3>
+              <p class="muted small">{b.by}</p>
+              <p>{b.blurb}</p>
+              <a class="more" href={b.href}>
+                Visit {b.site}
+              </a>
+            </div>
+          ))
+        }
+      </div>
+      <div class="also stack" style="--gap:14px">
+        <p class="eyebrow">Also on the table</p>
+        <div class="grid" style="--min:240px; --gap:12px 32px">
+          {
+            ALSO.map((l) => (
+              <p>
+                {l.href ? (
+                  <a class="strong" href={l.href}>
+                    {l.name}
+                  </a>
+                ) : (
+                  <span class="strong">{l.name}</span>
+                )}
+                <br />
+                {l.note}
+              </p>
+            ))
+          }
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band--surface" id="help">
+    <div class="wrap stack" style="--gap:40px">
+      <div class="stack measure">
+        <p class="eyebrow">If you would like our help</p>
+        <h2 class="title">We still teach. We still coach. We are picky.</h2>
+        <p class="lede">
+          No prices on this site. No shopping cart. Everything starts with a conversation, and some of them end there.
+        </p>
+      </div>
+      <div class="grid" style="--min:420px">
+        <div class="card card--blue on-dark">
+          <h3>Product Owner Workshop</h3>
+          <p>
+            Three days. You leave with a real backlog for a real product: vision, personas, story map, paper prototype.
+            When machines do more of the building, deciding what to build is the job that is left.
+          </p>
+          <a class="more" href="/work/#po">See the three days</a>
+        </div>
+        <div class="card card--blue on-dark">
+          <h3>Peer Mentoring</h3>
+          <p>
+            We grow the leaders inside your company so you can stop renting them. Each participant researches and
+            delivers one measurable improvement at work. It is how we ran Agile transformations. It is how we would run
+            an AI one.
+          </p>
+          <a class="more" href="/work/#mentoring">See how it works</a>
+        </div>
+        <div class="card card--big">
+          <h3>Coaching</h3>
+          <p>One-on-one for a leader, or thirty minutes at a time for a team. Direct questions. Occasional homework.</p>
+          <a class="more" href="/work/#coaching">See coaching</a>
+        </div>
+        <div class="card card--big">
+          <h3>Speaking</h3>
+          <p>
+            Keynotes, workshops and guest lectures from any of the three of us. We bring the stories. You bring the
+            chairs.
+          </p>
+          <a class="more" href="/work/#speaking">See the talks</a>
+        </div>
+      </div>
+      <p class="measure">
+        Also still taught: Agile Foundations, Kanban Foundations, Scrum Foundations and the Art of Agile Living
+        workshop. <a class="strong" href="/work/#foundations">See the foundations</a>
+      </p>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap split split--center">
+      <div class="stack">
+        <p class="eyebrow">Who has had us over</p>
+        <p class="clients">{CLIENTS} {CLIENTS_OPEN}</p>
+        <p class="muted">More than 20,000 people have taken classes Tom M. wrote. Most of them stayed awake.</p>
+      </div>
+      <figure class="quote">
+        <blockquote>&ldquo;An immersive experience where one learns by doing.&rdquo;</blockquote>
+        <figcaption>Heidi J. Musser, on fifteen years of training with Tom. [CONFIRM HER CURRENT TITLE.]</figcaption>
+      </figure>
+    </div>
+  </section>
+</Base>

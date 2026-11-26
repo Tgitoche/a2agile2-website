@@ -1,0 +1,20 @@
+{
+  "name": "a2agile-website",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A2Agile.com: the shared porch of Helene Gidley, Tom Meloche and Tom Bellinson",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@fontsource/source-sans-3": "^5.2.0",
+    "@fontsource/young-serif": "^5.2.0",
+    "astro": "^7.4.13"
+  }
+}

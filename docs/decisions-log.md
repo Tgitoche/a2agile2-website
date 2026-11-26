@@ -1,0 +1,57 @@
+# Decisions log
+
+Newest at the bottom. Each line says who decided. The full design plan and the Wix backup record are in the claude.ai Project "A2Agile.com Website" (`design-plan.md`, `wix-backup.md`).
+
+## 25 November 2026: the interview (Tom Meloche)
+
+- The site's job: not embarrass anyone, prove the brand is real, remind past clients, support speaking and consulting.
+- The story: the practice, reborn. Agile stated proudly and redefined as wrongness, feedback, and stability in the middle of change. "Embrace Change."
+- A2Agile is a shared brand of three people, each with an own LLC. It will not be a legal entity next year. Never write "Inc."
+- Flagships: Product Owner Workshop and Peer Mentoring. Also listed: Agile Foundations, Kanban Foundations, Scrum Foundations, coaching, the Art of Agile Living workshop (links out).
+- Retired: Scrum Certification, exam-prep and PDU language, prices, the Schedule page, Lean Coffee, the blog, the forum, the members area, the campaign pages, any ROI claim.
+- Launch with what is teachable now. Rewrite each workshop for AI as it is sold.
+- Speaking covers all three.
+- Old posts are kept as unpublished source material. Dead addresses go silently to home.
+- Feel: nearest BeIntentional.biz, furthest from TomMeloche.com. Voice: "we," as funny as TomMeloche.com. Retirement said out loud: "rare resources."
+
+## 26 November 2026 (Tom Meloche)
+
+- Concept approved: **The Porch.** Three empty chairs, favorite projects first, help if asked.
+- Mail for a2agile.com is at Google, administered by Tom and Helene. Tom owns the domain, the Google account and the Vercel project.
+- The domain stays registered at Wix and is repointed. Only the Wix site plan is cancelled.
+- Everything on the old site was exported. The text is in `archive/wix-2026-11-26/`. The full backup with images is on Tom's computer.
+- The old logo is dropped. New logo: **the porch shingle**, "A2Agile, Open by appointment."
+- Colors: **maize and blue**, for the Ann Arbor identity. This replaces the green and lemonade of the first design.
+- The Block M was asked for and is not used. It is the University of Michigan's own mark.
+- Build: Astro, as CeremonialSystems.com uses. Demo on Vercel for Helene and Tom Bellinson to review.
+- The contact form opens the visitor's own email app. No server, nothing stored. A form that delivers by itself (as on TomMeloche.com) is a later choice.
+
+## Sources for the facts on the site
+
+| Claim | Source |
+|---|---|
+| First public Agile class in Michigan, 2002; Helene was a student | `tom-meloche-site/docs/content.md` |
+| A2Agile started in 2018 by Tom M. and Helene | Same |
+| More than 20,000 people trained in classes Tom M. wrote | Same. The wording there is classes used by him and by instructors he certified. |
+| USAA: 400 teams. Five books. Three exits (Tom's own count). | Same |
+| Helene: 30+ years in IT, certified project manager, Agile Groupies 2008 | `art-of-agile-living-site/docs/book/authors.md` |
+| Tom Bellinson's bio lines | `intentional-culture-site/src/about.html` |
+| Product Owner agenda, Foundations length, mentoring programs, talk titles | The old A2Agile.com pages, now in `archive/` |
+| Heidi Musser's words | The old A2Agile.com home page |
+| Client names | The Art of Agile Living author bio and TomMeloche.com. **Not yet confirmed for publication.** |
+
+## Lines with no fact under them
+
+Invented jokes. Keep, rewrite or cut freely: "we are not sending flowers," "Most of them stayed awake," "A person answers. Eventually," "Nobody has asked for it back," "has been improving it since," "evened out the Toms," "We checked," "Photos are not current. Neither are we," "There is no ticket number," "So have we, mostly."
+
+## Still open
+
+- Client names: confirm the six shown; add Helene's and Tom Bellinson's.
+- Heidi Musser's current title. The other seven testimonials from the old home page.
+- Talks for Helene and Tom Bellinson. "Ask about" lines for all three. One more fact for Tom Bellinson.
+- Favorite resources and the YouTube channel address.
+- Product development consulting and Value Cycle consulting, both on the old Services page: keep or retire.
+- The annual Agile Coach Retreat: still running?
+- BeIntentional.biz says the two Toms founded A2Agile. Every other source says Tom Meloche and Helene Gidley, in 2018. This site follows the second.
+- The privacy page is a draft.
+- Whether Wix still allows DNS edits with no paid site plan. Confirm before cancelling the plan.

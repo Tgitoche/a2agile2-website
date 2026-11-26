@@ -1,0 +1,101 @@
+---
+import '@fontsource/young-serif/400.css';
+import '@fontsource/source-sans-3/400.css';
+import '@fontsource/source-sans-3/600.css';
+import '@fontsource/source-sans-3/700.css';
+import '../styles/site.css';
+import Shingle from '../components/Shingle.astro';
+import { SITE, NAV, CONTACT, DRAFT } from '../data/site';
+
+interface Props {
+  title?: string;
+  description?: string;
+  current?: string;
+  footNote?: string;
+}
+
+const {
+  title,
+  description = SITE.description,
+  current = '',
+  footNote = 'This site has no blog, no forum and no members area. We retired those first.',
+} = Astro.props;
+const pageTitle = title ? `${title} | A2Agile` : SITE.title;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
+    {DRAFT && <meta name="robots" content="noindex, nofollow" />}
+    <slot name="head" />
+  </head>
+  <body>
+    {
+      DRAFT && (
+        <p class="draft">
+          Draft for Helene and Tom B. Anything in [BRACKETS] is waiting on one of us. Every joke is negotiable.
+        </p>
+      )
+    }
+    <header class="wrap head">
+      <Shingle />
+      <nav class="nav" aria-label="Main">
+        {
+          NAV.map((item) => (
+            <a href={item.href} aria-current={item.id === current ? 'page' : undefined}>
+              {item.label}
+            </a>
+          ))
+        }
+        <a class="btn btn--blue" href="/contact/">Pull up a chair</a>
+      </nav>
+    </header>
+
+    <main>
+      <slot />
+    </main>
+
+    <slot name="closing">
+      <section class="band band--ink on-dark" id="hello">
+        <div class="wrap split split--center">
+          <div class="stack" style="--gap:20px; flex-basis:480px">
+            <h2 class="title" style="font-size:clamp(38px,5vw,64px); line-height:1.05">We are rare resources.</h2>
+            <p class="lede" style="max-width:560px">
+              Mostly retired means three calendars, strong opinions and limited availability. We take the problems we
+              find interesting, from people we would enjoy having lunch with. If that sounds like you, pull up a chair.
+            </p>
+          </div>
+          <div class="stack" style="--gap:14px; flex-basis:320px; align-items:flex-start">
+            <a class="btn btn--maize" href="/contact/">Write to the three of us</a>
+            <p>
+              {CONTACT.emails.map((e) => <><a href={`mailto:${e}`}>{e}</a><br /></>)}
+              <a href={CONTACT.phoneHref}>{CONTACT.phone}</a>
+            </p>
+            <p class="small muted">A person answers. Eventually. See above.</p>
+          </div>
+        </div>
+      </section>
+    </slot>
+
+    <footer class="foot on-dark">
+      <div class="wrap">
+        <p>
+          A2Agile is a shared porch, not a corporation. Helene Gidley, Tom Meloche and Tom Bellinson each run their own
+          practice and work together here. {CONTACT.place}.
+        </p>
+        <p>{footNote} <a href="/privacy/">Privacy</a></p>
+      </div>
+    </footer>
+  </body>
+</html>

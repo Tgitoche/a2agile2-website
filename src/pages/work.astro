@@ -1,0 +1,149 @@
+---
+import Base from '../layouts/Base.astro';
+import { PO_DAYS, MENTORING, FOUNDATIONS, TALKS } from '../data/site';
+---
+
+<Base
+  title="Work with us"
+  current="work"
+  description="A three-day Product Owner Workshop, peer mentoring, coaching, short foundations classes and talks, from the three people behind A2Agile. Arranged by conversation."
+  footNote="No prices on this page. We checked."
+>
+  <section class="wrap stack" style="--gap:20px; padding-block:56px 72px">
+    <p class="eyebrow">Work with us</p>
+    <h1 class="display--page">We teach what we have actually done.</h1>
+    <p class="lede measure">
+      Everything here is arranged by conversation and sized to your team. The examples are being rewritten for teams that
+      work with AI. We update a workshop when a client books it, which is the most Agile thing on this page.
+    </p>
+  </section>
+
+  <section class="band band--blue on-dark" id="po">
+    <div class="wrap stack" style="--gap:36px">
+      <div class="stack measure" style="--gap:14px">
+        <p class="eyebrow">Workshop. Three days.</p>
+        <h2 class="title">Product Owner Workshop</h2>
+        <p class="lede">
+          Creating products that rock. For the person whose boss said &ldquo;be our Product Owner&rdquo; and then left
+          the room. You bring a real product. You leave with its backlog.
+        </p>
+      </div>
+      <div class="grid">
+        {
+          PO_DAYS.map((day) => (
+            <div class="card card--ink">
+              <h3>{day.title}</h3>
+              <ul>
+                {day.items.map((i) => (
+                  <li>{i}</li>
+                ))}
+              </ul>
+            </div>
+          ))
+        }
+      </div>
+      <p class="measure">
+        The AI angle: when machines write more of the code, the scarce skill is deciding what to build and checking that
+        it worked. That has always been this workshop.
+      </p>
+      <div><a class="btn btn--maize" href="/contact/?topic=Product+Owner+Workshop">Ask about this workshop</a></div>
+    </div>
+  </section>
+
+  <section class="band" id="mentoring">
+    <div class="wrap split">
+      <div class="stack" style="--gap:14px">
+        <p class="eyebrow">Program. A quarter or more.</p>
+        <h2 class="title">Peer Mentoring</h2>
+        <p class="lede">
+          We grow the leaders inside your company so you can stop renting them. Each participant researches and delivers
+          one measurable improvement where they work. Then they teach the next person.
+        </p>
+        <p>
+          That is how change spreads when we are not in the room, and we are mostly not in the room. It is also the right
+          shape for AI adoption: your people teaching your people.
+        </p>
+        <div><a class="btn btn--blue" href="/contact/?topic=Peer+Mentoring">Ask about peer mentoring</a></div>
+      </div>
+      <div class="stack">
+        {
+          MENTORING.map((m) => (
+            <div class="card card--line" style="padding:24px">
+              <h3 style="font-size:22px">{m.title}</h3>
+              <p>{m.copy}</p>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="band band--surface" id="coaching">
+    <div class="wrap stack" style="--gap:32px">
+      <h2 class="title">Coaching</h2>
+      <div class="grid" style="--min:300px">
+        <div class="stack" style="--gap:8px">
+          <h3 style="font-size:24px">One leader at a time</h3>
+          <p>Goals, a look at your real work, and an hour of direct questions. For the person carrying the change.</p>
+        </div>
+        <div class="stack" style="--gap:8px">
+          <h3 style="font-size:24px">Thirty minutes with the team</h3>
+          <p>
+            Short sessions on the skills and ceremonies the classes do not cover. Most of the benefit of a full-time
+            coach. A fraction of the calendar.
+          </p>
+        </div>
+      </div>
+      <div><a class="btn btn--blue" href="/contact/?topic=Coaching">Ask about coaching</a></div>
+    </div>
+  </section>
+
+  <section class="band" id="foundations">
+    <div class="wrap stack" style="--gap:32px">
+      <div class="stack measure" style="--gap:14px">
+        <h2 class="title">The foundations</h2>
+        <p class="lede">
+          Short, hands-on, and free of exam prep. We stopped teaching to the certificate. Nobody has asked for it back.
+        </p>
+      </div>
+      <div class="grid" style="--min:240px">
+        {
+          FOUNDATIONS.map((f) => (
+            <div class="card card--line" style="padding:24px; gap:8px">
+              <h3 style="font-size:22px">{f.title}</h3>
+              <p>
+                {f.copy}{' '}
+                {f.link && (
+                  <a class="strong" href={f.link.href}>
+                    {f.link.label}
+                  </a>
+                )}
+              </p>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="band band--maize" id="speaking">
+    <div class="wrap stack" style="--gap:32px">
+      <div class="stack measure" style="--gap:14px">
+        <h2 class="title">Speaking</h2>
+        <p class="lede">Keynotes, workshops and guest lectures. We bring the stories. You bring the chairs.</p>
+      </div>
+      <div class="grid talks">
+        {
+          TALKS.map((t) => (
+            <p>
+              <strong>{t.title}</strong>
+              <br />
+              {t.who}
+            </p>
+          ))
+        }
+      </div>
+      <div><a class="btn btn--blue" href="/contact/?topic=Speaking">Ask one of us to speak</a></div>
+    </div>
+  </section>
+</Base>

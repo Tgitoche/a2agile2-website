@@ -1,0 +1,68 @@
+---
+import Base from '../layouts/Base.astro';
+import { CONTACT } from '../data/site';
+
+const topics = ['Just saying hello', 'Product Owner Workshop', 'Peer Mentoring', 'Coaching', 'Speaking', 'A foundations class', 'Something else'];
+const to = CONTACT.emails.join(',');
+---
+
+<Base
+  title="Pull up a chair"
+  description="Write to Helene Gidley, Tom Meloche and Tom Bellinson at A2Agile. A person answers."
+  footNote="There is no ticket number. There is no queue."
+>
+  <section class="wrap split" style="padding-block:56px 80px">
+    <div class="stack" style="--gap:20px">
+      <p class="eyebrow">Contact</p>
+      <h1 class="display--page">Pull up a chair.</h1>
+      <p class="lede">
+        Tell us what you are working on. One of the three of us will write back. If we are the wrong people, we usually
+        know the right ones.
+      </p>
+      <p>
+        {CONTACT.emails.map((e) => <><a class="strong" href={`mailto:${e}`}>{e}</a><br /></>)}
+        <a class="strong" href={CONTACT.phoneHref}>{CONTACT.phone}</a><br />
+        {CONTACT.place}
+      </p>
+    </div>
+
+    <div class="card card--line card--big">
+      <form class="form" id="hello-form" data-to={to}>
+        <label for="f-name">Your name <input id="f-name" name="name" autocomplete="name" required /></label>
+        <label for="f-topic">
+          What it is about
+          <select id="f-topic" name="topic">
+            {topics.map((t) => <option>{t}</option>)}
+          </select>
+        </label>
+        <label for="f-message">Your message <textarea id="f-message" name="message" required></textarea></label>
+        <div><button class="btn btn--blue" type="submit">Open it in my email</button></div>
+        <p class="small muted">
+          This button opens your own email app with the message filled in, addressed to Tom and Helene. Nothing is sent
+          from this page and nothing is stored.
+        </p>
+      </form>
+      <noscript><p>The form needs JavaScript. The addresses beside it do not.</p></noscript>
+    </div>
+  </section>
+
+  <Fragment slot="closing" />
+</Base>
+
+<script>
+  const form = document.getElementById('hello-form') as HTMLFormElement | null;
+  if (form) {
+    const wanted = new URLSearchParams(location.search).get('topic');
+    const select = form.elements.namedItem('topic') as HTMLSelectElement;
+    if (wanted) {
+      for (const o of Array.from(select.options)) if (o.value === wanted) select.value = wanted;
+    }
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const data = new FormData(form);
+      const subject = `${data.get('topic')} (A2Agile.com)`;
+      const body = `${data.get('message')}\n\n${data.get('name')}`;
+      location.href = `mailto:${form.dataset.to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    });
+  }
+</script>

@@ -1,0 +1,68 @@
+---
+import Base from '../layouts/Base.astro';
+import { PEOPLE, HISTORY } from '../data/site';
+---
+
+<Base
+  title="The three of us"
+  current="people"
+  description="Helene Gidley, Tom Meloche and Tom Bellinson: three friends, three separate practices, one shared porch in Ann Arbor."
+  footNote="Photos are not current. Neither are we."
+>
+  <section class="wrap stack" style="--gap:20px; padding-block:56px 64px">
+    <p class="eyebrow">The three of us</p>
+    <h1 class="display--page">Two Toms and a Helene.</h1>
+    <p class="lede measure">
+      Three friends, three separate practices, one shared porch. Tom M. and Helene met in a classroom in 2002. Tom B.
+      arrived later and evened out the Toms. We are all still speaking.
+    </p>
+  </section>
+
+  <section class="wrap grid" style="--min:300px; --gap:32px; padding-bottom:80px">
+    {
+      PEOPLE.map((p) => (
+        <article class="card card--line person">
+          <img src={p.photo} alt={p.name} width="148" height="148" loading="lazy" />
+          <h2>{p.name}</h2>
+          <p class="strong">{p.role}</p>
+          <p>{p.bio}</p>
+          <ul>
+            {p.facts.map((f) => (
+              <li>{f}</li>
+            ))}
+          </ul>
+          <p class="muted">{p.ask}</p>
+          <a class="more" href={p.link.href}>
+            {p.link.label}
+          </a>
+        </article>
+      ))
+    }
+  </section>
+
+  <section class="band band--surface">
+    <div class="wrap split">
+      <div class="stack" style="--gap:14px; flex-basis:320px">
+        <h2 class="title title--sm">A short history of the porch</h2>
+        <p>Every line has a year on it so you can see how long we have been at this.</p>
+      </div>
+      <div class="rows" style="flex:2 1 520px">
+        {
+          HISTORY.map((h) => (
+            <p>
+              <strong>{h.year}</strong>
+              <span>{h.line}</span>
+            </p>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <section slot="closing" class="band band--ink on-dark">
+    <div class="wrap split split--center">
+      <h2 class="title title--sm" style="flex-basis:420px">Not sure which of us to ask? Ask all three. We talk.</h2>
+      <div style="flex:0 1 auto"><a class="btn btn--maize" href="/contact/">Write to the three of us</a></div>
+    </div>
+  </section>
+</Base>
