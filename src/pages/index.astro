@@ -59,13 +59,33 @@ import { BOOKS, ALSO, IDEAS, CLIENTS, CLIENTS_OPEN, PEOPLE } from '../data/site'
 
   <section class="band band--surface">
     <div class="wrap stack" style="--gap:40px">
-      <div class="stack measure">
+      <div class="split split--center">
+      <div class="stack measure" style="flex:2 1 480px">
         <p class="eyebrow">Agile, as we mean it</p>
         <h2 class="title">Agile was never the big package.</h2>
         <p class="lede">
           The frameworks got large. Then they got certified. Some of that is fading, and we are not sending flowers. Tom
           taught Michigan's first public Agile class in 2002. Helene was in the room. What we teach is smaller and harder to kill.
         </p>
+      </div>
+      <svg class="loop" viewBox="0 0 300 232" role="img" aria-label="A loop with three stops: guess, ship, find out. In the middle: be wrong sooner.">
+        <circle class="loop__ring" cx="150" cy="122" r="70"></circle>
+        <g class="loop__heads">
+          <path d="M215.1 94.8L214.2 79.2L202 86.2Z"></path>
+          <path d="M141 192L155 199V185Z"></path>
+          <path d="M93.9 79.2L80.8 87.8L93 94.8Z"></path>
+        </g>
+        <g class="loop__stops">
+          <circle cx="150" cy="52" r="10"></circle>
+          <circle cx="210.6" cy="157" r="10"></circle>
+          <circle cx="89.4" cy="157" r="10"></circle>
+        </g>
+        <text x="150" y="30" text-anchor="middle">Guess</text>
+        <text x="228" y="186" text-anchor="start">Ship</text>
+        <text x="72" y="186" text-anchor="end">Find out</text>
+        <text class="loop__mid" x="150" y="118" text-anchor="middle">be wrong</text>
+        <text class="loop__mid" x="150" y="138" text-anchor="middle">sooner</text>
+      </svg>
       </div>
       <div class="grid">
         {

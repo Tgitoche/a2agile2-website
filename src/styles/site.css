@@ -101,6 +101,14 @@ a:hover { color: var(--ink); }
 .chairs a { text-align: center; font-weight: 700; font-size: 16px; padding-block: 12px; }
 .hero__caption { text-align: center; padding-bottom: 40px; }
 
+/* The loop beside "Agile, as we mean it" */
+.split > .loop { flex: 0 1 300px; width: 100%; max-width: 320px; margin-inline: auto; display: block; }
+.loop__ring { fill: none; stroke: var(--ink); stroke-width: 3.5; }
+.loop__heads { fill: var(--ink); }
+.loop__stops { fill: var(--maize); stroke: var(--ink); stroke-width: 3.5; }
+.loop text { font-family: var(--sans); font-weight: 700; font-size: 18px; fill: var(--ink); }
+.loop .loop__mid { font-size: 15px; fill: var(--muted); }
+
 /* Cards */
 .card { background: var(--paper); border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 10px; }
 .card--line { background: var(--surface); border: 1px solid var(--line); }
