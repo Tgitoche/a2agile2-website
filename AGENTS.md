@@ -20,7 +20,6 @@ A2Agile is a shared name, not a company. It belongs to three mostly retired frie
 - **No prices. No schedule. No shopping cart.** Everything is arranged by conversation.
 - **No certification, exam-prep or PDU language. No ROI claim or guarantee.**
 - **Say "we."** Never "A2Agile Inc." or "A2Agile LLC." There is no entity.
-- **The University of Michigan's Block M is not used**, drawn or imitated. The Ann Arbor identity comes from the colors, the "A2" and the shingle.
 - **Only the nine colors** at the top of `src/styles/site.css`. Only two typefaces: Young Serif and Source Sans 3.
 - **No tracking.** No analytics, cookies or third-party scripts unless the owners decide it and `privacy.astro` is changed in the same commit.
 - **Nothing in `archive/` or `docs/` is published.** Most archived posts are Tom Bellinson's writing. Reuse is his call.

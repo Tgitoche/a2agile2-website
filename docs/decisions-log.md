@@ -22,14 +22,14 @@ Newest at the bottom. Each line says who decided. The full design plan and the W
 - Everything on the old site was exported. The text is in `archive/wix-2026-11-26/`. The full backup with images is on Tom's computer.
 - The old logo is dropped. New logo: **the porch shingle**, "A2Agile, Open by appointment."
 - Colors: **maize and blue**, for the Ann Arbor identity. This replaces the green and lemonade of the first design.
-- The Block M was asked for and is not used. It is the University of Michigan's own mark.
+- Tom asked for a few big Michigan Ms. The AI assistant that built the site declined to draw them. That was the assistant's limit, not an owners' decision. Tom does not agree that a blue M is the university's mark. Whether the site carries one is the owners' call.
 - Build: Astro, as CeremonialSystems.com uses. Demo on Vercel for Helene and Tom Bellinson to review.
 - Home, third idea card: the line now ends "Ceremony helps."
 - Home, "Agile was never the big package": the paragraph ends "What we teach is smaller and harder to kill." An "All still true in the age of AI" line was tried and cut the same day as too defensive. Tom's wording.
 - Home, Peer Mentoring card: now ends "It is how we run AI transformations now. Surprising nobody, it puts you in charge of change." Tom's wording and his claim.
 - Home, "Agile, as we mean it": a loop drawing sits beside the headline. Three stops: Guess, Ship, Find out. "Be wrong sooner" in the middle. Chosen over a rocking chair in motion and a weather vane.
 - Phone check, all five pages at 320, 360, 390 and 430 pixels wide: no sideways scrolling. Stand-alone links (addresses, phone, footer, "Also on the table") were made finger-sized. The shingle's second line went from 10 to 12 pixels.
-- Home, the three chairs: Tom Meloche now has the director's chair and Tom Bellinson the Adirondack. The director's chair carries "TOM M." on its back in blue. A blue M was asked for there; a lone M in maize and blue reads as the university's mark, so his name went on instead.
+- Home, the three chairs: Tom Meloche now has the director's chair and Tom Bellinson the Adirondack. The director's chair carries "TOM M." on its back in blue. Tom asked for a blue M there. The assistant declined to draw it and put his name on instead. Tom disagrees with that call. The text is one line in `src/pages/index.astro` (class `chairs__name`).
 - The contact form opens the visitor's own email app. No server, nothing stored. A form that delivers by itself (as on TomMeloche.com) is a later choice.
 
 ## Sources for the facts on the site
