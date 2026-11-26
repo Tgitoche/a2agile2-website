@@ -81,7 +81,7 @@ export const IDEAS = [
   },
   {
     title: 'Stay steady while it moves.',
-    copy: 'Change is the weather, not the emergency. A good team feels stable in the middle of it.',
+    copy: 'Change is the weather, not the emergency. A good team feels stable in the middle of it. Ceremony helps.',
   },
 ];
 

@@ -24,6 +24,7 @@ Newest at the bottom. Each line says who decided. The full design plan and the W
 - Colors: **maize and blue**, for the Ann Arbor identity. This replaces the green and lemonade of the first design.
 - The Block M was asked for and is not used. It is the University of Michigan's own mark.
 - Build: Astro, as CeremonialSystems.com uses. Demo on Vercel for Helene and Tom Bellinson to review.
+- Home, third idea card: the line now ends "Ceremony helps."
 - The contact form opens the visitor's own email app. No server, nothing stored. A form that delivers by itself (as on TomMeloche.com) is a later choice.
 
 ## Sources for the facts on the site
