@@ -98,6 +98,7 @@ a:hover { color: var(--ink); }
 .chairs svg g { fill: none; stroke: var(--ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
 .chairs .seat { fill: var(--maize); }
 .chairs .back { fill: var(--surface); }
+.chairs svg .chairs__name { fill: var(--blue); stroke: none; font-family: var(--sans); font-weight: 700; font-size: 12px; letter-spacing: 0.04em; }
 .chairs a { text-align: center; font-weight: 700; font-size: 16px; padding-block: 12px; }
 .hero__caption { text-align: center; padding-bottom: 40px; }
 

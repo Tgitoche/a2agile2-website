@@ -29,6 +29,7 @@ Newest at the bottom. Each line says who decided. The full design plan and the W
 - Home, Peer Mentoring card: now ends "It is how we run AI transformations now. Surprising nobody, it puts you in charge of change." Tom's wording and his claim.
 - Home, "Agile, as we mean it": a loop drawing sits beside the headline. Three stops: Guess, Ship, Find out. "Be wrong sooner" in the middle. Chosen over a rocking chair in motion and a weather vane.
 - Phone check, all five pages at 320, 360, 390 and 430 pixels wide: no sideways scrolling. Stand-alone links (addresses, phone, footer, "Also on the table") were made finger-sized. The shingle's second line went from 10 to 12 pixels.
+- Home, the three chairs: Tom Meloche now has the director's chair and Tom Bellinson the Adirondack. The director's chair carries "TOM M." on its back in blue. A blue M was asked for there; a lone M in maize and blue reads as the university's mark, so his name went on instead.
 - The contact form opens the visitor's own email app. No server, nothing stored. A form that delivers by itself (as on TomMeloche.com) is a later choice.
 
 ## Sources for the facts on the site
