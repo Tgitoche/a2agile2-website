@@ -91,7 +91,9 @@ export const IDEAS = [
   },
 ];
 
-export const CLIENTS = 'Apple, Ford, USAA, Coca-Cola, T-Mobile, the University of Michigan.';
+// Sources: tom-meloche-site (the 19 names on TomMeloche.com) and the Art of Agile Living author bio (T-Mobile).
+export const CLIENTS =
+  'Apple, Ford, General Motors, General Electric, Pfizer, USAA, Liberty Mutual, Nationwide, Domino\'s, Coca-Cola, T-Mobile, BP, Blue Cross Blue Shield of Michigan, Thomson Reuters, HarperCollins, Lawrence Livermore National Labs, Edward Jones, Cummins, the University of Michigan, and Sun Microsystems.';
 
 export const PO_DAYS = [
   { title: 'Day one. Why.', items: ['Visioning', 'Business modelling', 'The IDEO deep dive, revisited', 'Value stream mapping'] },
