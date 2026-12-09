@@ -142,7 +142,7 @@ export const PEOPLE = [
       'Founded the Agile Groupies meetup in 2008',
       "Took Tom Meloche's first Agile class in 2002 and has been improving it since",
     ],
-    ask: 'Ask Helene about: personal and team productivity, remote work, coaching coaches. [CONFIRM]',
+    ask: 'Ask Helene about: personal and team productivity, remote work, coaching coaches.',
     link: { href: 'mailto:Helene@A2Agile.com', label: 'Helene@A2Agile.com' },
   },
   {
@@ -155,7 +155,7 @@ export const PEOPLE = [
       'CTO and co-founder, QuestionsHeal',
       'Coached a transformation at USAA across 400 teams',
     ],
-    ask: 'Ask Tom Meloche about: product, engineering, AI and what the meeting is for. [CONFIRM]',
+    ask: 'Ask Tom Meloche about: product, engineering, AI and what the meeting is for.',
     link: { href: 'https://tommeloche.com', label: 'TomMeloche.com' },
   },
   {
@@ -164,7 +164,7 @@ export const PEOPLE = [
     role: 'Co-founder of Intentional Culture. The other Tom.',
     bio: 'Spent decades inside software organizations watching what works and what quietly unravels, then writing down the difference. Usually the first to spot the structural problem everyone else is treating as a people problem.',
     facts: ['Co-author, Wildly Successful!', 'Works with founders scaling past fifty people', '[ONE MORE FACT TOM B. WANTS HERE]'],
-    ask: 'Ask Tom Bellinson about: culture, leadership and companies that grew faster than their habits. [CONFIRM]',
+    ask: 'Ask Tom Bellinson about: culture, leadership and companies that grew faster than their habits.',
     link: { href: 'https://www.beintentional.biz', label: 'BeIntentional.biz' },
   },
 ];
