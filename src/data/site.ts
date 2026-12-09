@@ -92,7 +92,6 @@ export const IDEAS = [
 ];
 
 export const CLIENTS = 'Apple, Ford, USAA, Coca-Cola, T-Mobile, the University of Michigan.';
-export const CLIENTS_OPEN = '[CLIENTS HELENE AND TOM B. WANT NAMED.]';
 
 export const PO_DAYS = [
   { title: 'Day one. Why.', items: ['Visioning', 'Business modelling', 'The IDEO deep dive, revisited', 'Value stream mapping'] },
