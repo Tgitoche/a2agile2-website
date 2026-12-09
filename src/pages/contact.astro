@@ -20,7 +20,7 @@ const to = CONTACT.emails.join(',');
         know the right ones.
       </p>
       <p class="taplist">
-        {CONTACT.emails.map((e) => <a class="tap strong" href={`mailto:${e}`}>{e}</a>)}
+        {CONTACT.people.map((c) => <a class="tap strong" href={`mailto:${c.email}`}>{c.name}: {c.email}</a>)}
         <a class="tap strong" href={CONTACT.phoneHref}>{CONTACT.phone}</a>
         <span>{CONTACT.place}</span>
       </p>
@@ -38,7 +38,7 @@ const to = CONTACT.emails.join(',');
         <label for="f-message">Your message <textarea id="f-message" name="message" required></textarea></label>
         <div><button class="btn btn--blue" type="submit">Open it in my email</button></div>
         <p class="small muted">
-          This button opens your own email app with the message filled in, addressed to Tom and Helene. Nothing is sent
+          This button opens your own email app with the message filled in, addressed to Tom Meloche, Helene Gidley and Tom Bellinson. Nothing is sent
           from this page and nothing is stored.
         </p>
       </form>

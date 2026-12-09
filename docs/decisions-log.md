@@ -88,3 +88,7 @@ Ten images from the Wix backup (`media/`, taken from the old class pages) are on
 | Facts | "In the room" and "You leave with" draw only on the old class agendas. The line about a "dramatically better understanding" is Tom's wording. Draft headlines are for the owners to rewrite. |
 | Art of Agile Living | The Training card and the foundations card on /work use the sibling site's line, "Sticky notes. A wall. Twenty minutes a day." The card also links to the book. |
 | Left out | The sibling page's AI "why now" section, its testimonials, and anything that sounds like a results claim. |
+
+## 9 December 2026 (Tom Meloche): the two Toms are always fully named
+
+Wherever contact details or names appear, it is "Tom Meloche" and "Tom Bellinson," never "Tom M.", "Tom B." or "Tom" alone. Contact lists show each person's name beside their address. Tom Bellinson's address, TBellinson@A2Agile.com, comes from the booking calendar code in the Intentional Culture site; his BeIntentional.biz pages list only the shared info@beintentional.biz and (734) 355-0983. **Tom Bellinson to confirm the address.** The contact form now opens an email addressed to all three. The personal Gmail address in the same code is not used.

@@ -20,7 +20,13 @@ export const NAV = [
 ];
 
 export const CONTACT = {
-  emails: ['Tom@A2Agile.com', 'Helene@A2Agile.com'],
+  people: [
+    { name: 'Tom Meloche', email: 'Tom@A2Agile.com' },
+    { name: 'Helene Gidley', email: 'Helene@A2Agile.com' },
+    // [CONFIRM WITH TOM BELLINSON] This is the mailbox his booking calendar on BeIntentional.biz uses.
+    { name: 'Tom Bellinson', email: 'TBellinson@A2Agile.com' },
+  ],
+  emails: ['Tom@A2Agile.com', 'Helene@A2Agile.com', 'TBellinson@A2Agile.com'],
   phone: '734 355 0983',
   phoneHref: 'tel:+17343550983',
   place: 'Ann Arbor, Michigan',
@@ -59,8 +65,8 @@ export const BOOKS = [
 
 // The smaller links under the books. Leave href empty for a line that is still a question.
 export const ALSO = [
-  { name: 'QuestionsHeal.com', href: 'https://questionsheal.com', note: 'A self-inquiry app. Tom M. is CTO and co-founder.' },
-  { name: 'TomMeloche.com', href: 'https://tommeloche.com', note: 'One page about Tom M. Some jokes.' },
+  { name: 'QuestionsHeal.com', href: 'https://questionsheal.com', note: 'A self-inquiry app. Tom Meloche is CTO and co-founder.' },
+  { name: 'TomMeloche.com', href: 'https://tommeloche.com', note: 'One page about Tom Meloche. Some jokes.' },
   {
     name: 'Agile Groupies',
     href: 'https://www.meetup.com/agile-groupies/',
@@ -119,11 +125,11 @@ export const FOUNDATIONS = [
 ];
 
 export const TALKS = [
-  { title: 'AI and the return of human-sized teams', who: 'Tom M.' },
-  { title: 'Culture on purpose', who: 'The two Toms.' },
-  { title: 'The Art of Agile Living', who: 'Helene and Tom M.' },
-  { title: 'Ceremony, the forgotten art of leadership', who: 'Tom M.' },
-  { title: 'Billion Dollar Agile', who: 'Tom M., on coaching inside a company that spends over $10 billion a year on software.' },
+  { title: 'AI and the return of human-sized teams', who: 'Tom Meloche' },
+  { title: 'Culture on purpose', who: 'Tom Bellinson and Tom Meloche.' },
+  { title: 'The Art of Agile Living', who: 'Helene Gidley and Tom Meloche' },
+  { title: 'Ceremony, the forgotten art of leadership', who: 'Tom Meloche' },
+  { title: 'Billion Dollar Agile', who: 'Tom Meloche, on coaching inside a company that spends over $10 billion a year on software.' },
   { title: "[HELENE'S TALKS] and [TOM B.'S TALKS]", who: '[Titles to confirm with each of them.]' },
 ];
 
@@ -151,7 +157,7 @@ export const PEOPLE = [
       'CTO and co-founder, QuestionsHeal',
       'Coached a transformation at USAA across 400 teams',
     ],
-    ask: 'Ask Tom M. about: product, engineering, AI and what the meeting is for. [CONFIRM]',
+    ask: 'Ask Tom Meloche about: product, engineering, AI and what the meeting is for. [CONFIRM]',
     link: { href: 'https://tommeloche.com', label: 'TomMeloche.com' },
   },
   {
@@ -160,15 +166,15 @@ export const PEOPLE = [
     role: 'Co-founder of Intentional Culture. The other Tom.',
     bio: 'Spent decades inside software organizations watching what works and what quietly unravels, then writing down the difference. Usually the first to spot the structural problem everyone else is treating as a people problem.',
     facts: ['Co-author, Wildly Successful!', 'Works with founders scaling past fifty people', '[ONE MORE FACT TOM B. WANTS HERE]'],
-    ask: 'Ask Tom B. about: culture, leadership and companies that grew faster than their habits. [CONFIRM]',
+    ask: 'Ask Tom Bellinson about: culture, leadership and companies that grew faster than their habits. [CONFIRM]',
     link: { href: 'https://www.beintentional.biz', label: 'BeIntentional.biz' },
   },
 ];
 
 export const HISTORY = [
-  { year: '2002', line: 'Tom M. teaches the first public Agile class in Michigan. Helene is in it.' },
+  { year: '2002', line: 'Tom Meloche teaches the first public Agile class in Michigan. Helene is in it.' },
   { year: '2008', line: 'Helene founds the Agile Groupies meetup in Ann Arbor.' },
-  { year: '2018', line: 'Tom M. and Helene start A2Agile. See 2002.' },
+  { year: '2018', line: 'Tom Meloche and Helene start A2Agile. See 2002.' },
   { year: '2024', line: 'The Art of Agile Living is published.' },
   { year: '2025', line: 'The two Toms publish Wildly Successful! and narrate the audiobook themselves.' },
   { year: '2026', line: 'We declare ourselves mostly retired. Then we build a new website.' },

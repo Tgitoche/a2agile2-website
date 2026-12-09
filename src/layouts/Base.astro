@@ -44,7 +44,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     {
       DRAFT && (
         <p class="draft">
-          Draft for Helene and Tom B. Anything in [BRACKETS] is waiting on one of us. Every joke is negotiable.
+          Draft for Helene and Tom Bellinson. Anything in [BRACKETS] is waiting on one of us. Every joke is negotiable.
         </p>
       )
     }
@@ -79,7 +79,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
           <div class="stack" style="--gap:14px; flex-basis:320px; align-items:flex-start">
             <a class="btn btn--maize" href="/contact/">Write to the three of us</a>
             <p class="taplist">
-              {CONTACT.emails.map((e) => <a class="tap" href={`mailto:${e}`}>{e}</a>)}
+              {CONTACT.people.map((c) => <a class="tap" href={`mailto:${c.email}`}>{c.name}: {c.email}</a>)}
               <a class="tap" href={CONTACT.phoneHref}>{CONTACT.phone}</a>
             </p>
             <p class="small muted">A person answers. Eventually. See above.</p>
