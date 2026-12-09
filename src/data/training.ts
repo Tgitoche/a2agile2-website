@@ -18,6 +18,10 @@ export interface Workshop {
   history?: { title: string; body: string[] };
   quotes?: { text: string; by: string }[];
   topic: string; // pre-selects the subject on the contact form
+  headline: string; // the line at the top of the page and on the card
+  inTheRoom: string[]; // what students do, from the old agendas only
+  ideas: { title: string; copy: string }[]; // "Simple on purpose"
+  leaveWith: string[]; // what students leave with, ahead of the handouts in `brought`
   image: Img; // card and top of the page
   photos?: Img[]; // more photos from real classes
   diagram?: Img & { caption: string };
@@ -32,6 +36,21 @@ export const WORKSHOPS: Workshop[] = [
   {
     slug: 'product-owner',
 
+    headline: 'A backlog in three days. Bring a real product.',
+    inTheRoom: [
+      'Three days of hands-on work with nine tools for building backlogs. The old page promised you would not be bored.',
+      'Day one is vision and business modelling. Day two is personas, story mapping and user stories. Day three is prototypes, acceptance criteria, estimating and prioritizing.',
+      'Along the way you practice the ceremonies for ideation, choosing users, prioritizing work and getting feedback.',
+    ],
+    ideas: [
+      { title: 'Why, who, what exactly.', copy: 'The three days run in that order.' },
+      { title: 'A good backlog in three hours.', copy: 'A great one in three days. The Value Cycle is the loop that makes it possible.' },
+      { title: 'Practice the ceremonies.', copy: 'Ideation, user selection, prioritization and feedback each get a ceremony you can repeat at work.' },
+    ],
+    leaveWith: [
+      'The backlog for the product you brought.',
+      'A dramatically better understanding of what to build, for whom, and how you will know it worked.',
+    ],
     image: { src: '/assets/training/class-product-owner-personas.jpg', alt: 'Tom Meloche presenting example personas on a wall screen to a class' },
     photos: [{ src: '/assets/training/class-product-owner-group.jpg', alt: 'A Product Owner class gathered for a group photo around tables covered in sticky notes' }],
     diagram: { src: '/assets/training/diagram-value-cycle.jpg', alt: 'The Value Cycle: vision, value stream map, persona map and story map joined in a loop', caption: 'The Value Cycle, the loop the workshop is built around.' },    name: 'Product Owner Workshop',
@@ -104,6 +123,18 @@ export const WORKSHOPS: Workshop[] = [
   {
     slug: 'agile-foundations',
 
+    headline: 'Be wrong sooner. Learn it by doing.',
+    inTheRoom: [
+      'Three two-hour sessions. We start with the birth of Agile, then the tradeoffs exercise, then wrongness, metaphor and ceremony.',
+      'A ninety-minute immersion exercise applies Agile to everyday activities, so the vocabulary has something to attach to.',
+      'The name game exercise and a value stream mapping exercise are in there too. Ford, Toyota and SpaceX come up.',
+    ],
+    ideas: [
+      { title: 'Wrongness is feedback.', copy: 'You will be wrong. The only choice is when you find out.' },
+      { title: 'Metaphor is over-communication.', copy: 'Over-communicate, and use a metaphor to do it.' },
+      { title: 'Copiers are ceremony.', copy: 'A behavior practiced on purpose becomes a habit, and a habit becomes the culture.' },
+    ],
+    leaveWith: ['A dramatically better understanding of why Agile works and where to use it, at work and at home.'],
     image: { src: '/assets/training/class-agile-foundations-wall.jpg', alt: 'Students at a long table and two people at a wall covered in sticky notes during an Agile class' },    name: 'Agile Foundations Workshop',
     tagline: 'The heart of Agile.',
     length: 'Six hours, live or remote',
@@ -157,6 +188,18 @@ export const WORKSHOPS: Workshop[] = [
   {
     slug: 'scrum-foundations',
 
+    headline: 'Run a Sprint in the room.',
+    inTheRoom: [
+      'The class opens with a ninety-minute Scrum simulation, so everything after it has something to point at.',
+      'Then the values, the roles, the events and the artifacts, with simulations and collaborative exercises through the six hours.',
+      'No bystanders. Everyone takes part.',
+    ],
+    ideas: [
+      { title: 'Start with the simulation.', copy: 'Experience a Sprint first. The vocabulary comes easily after.' },
+      { title: 'Values before ceremonies.', copy: 'Commitment, courage, focus, openness and respect. The events only work if these are real.' },
+      { title: 'The Sprint is the heartbeat.', copy: 'Planning, daily Scrum, review and retrospective all hang off it.' },
+    ],
+    leaveWith: ['A dramatically better understanding of how Scrum works, and of how a real team uses it.'],
     image: { src: '/assets/training/class-scrum-simulation.jpg', alt: 'Students standing around a table of building blocks in front of a wall of sticky notes during the Scrum simulation' },
     photos: [
       { src: '/assets/training/class-scrum-cards.jpg', alt: 'Students beside a wall of Scrum term cards: Scrum Team, Daily Scrum, Sprint Backlog and more' },
@@ -209,6 +252,17 @@ export const WORKSHOPS: Workshop[] = [
   {
     slug: 'kanban-foundations',
 
+    headline: 'See the work. Limit it. Improve it.',
+    inTheRoom: [
+      'Two of the six hours go to the Dot Game, an exercise that teaches Kanban topics and vocabulary by doing them.',
+      'Then a work in progress limits exercise, a look at cycle time, lead time and throughput, and the common ways Kanban goes wrong.',
+    ],
+    ideas: [
+      { title: 'Start with what you do now.', copy: 'No need to overhaul the process on day one.' },
+      { title: 'Change a little at a time.', copy: 'Evolutionary, not revolutionary.' },
+      { title: 'Leadership at every level.', copy: 'Everyone contributes to improvement, not only the person with the title.' },
+    ],
+    leaveWith: ['A dramatically better understanding of how work flows through your team and where it gets stuck.'],
     image: { src: '/assets/training/class-kanban-notes.jpg', alt: 'Students at a window covered in sticky notes during a Kanban exercise' },    name: 'Kanban Foundations Workshop',
     tagline: 'Simple productivity solutions.',
     length: 'Six hours, hands-on',
@@ -263,8 +317,9 @@ export const LINK_OUTS = [
   {
     name: 'The Art of Agile Living Workshop',
     length: 'Two hours',
-    blurb: 'Agile for one person and one wall: home projects, and blending them into a workday at home.',
+    blurb: 'Sticky notes. A wall. Twenty minutes a day. Two hours, online or in person, with the authors of the book. Bring your real to-do list.',
     href: 'https://www.artofagileliving.com/workshop.html',
     label: 'It has its own site.',
+    also: { href: 'https://www.artofagileliving.com', label: 'Or start with the book.' },
   },
 ];

@@ -78,3 +78,13 @@ Invented jokes. Keep, rewrite or cut freely: "we are not sending flowers," "Most
 ## 9 December 2026 (Tom Meloche): photos on the Training pages
 
 Ten images from the Wix backup (`media/`, taken from the old class pages) are on the Training pages, resized to 1400 pixels wide. Class photos show students and Tom Meloche; the Value Cycle and development cycle diagrams are the old A2Agile art. Not used: the headshots, the Joy, Inc. book cover, the stock-people cutouts and the low-resolution table photo.
+
+## 9 December 2026 (Tom Meloche): Training pages follow the Art of Agile Living structure
+
+| Topic | Decision |
+|---|---|
+| Structure | Each workshop page opens with an outcome headline, then "In the room," "Simple on purpose," "You leave with," who it is for, the full outline, photos, quotes and the old-days note. Modeled on artofagileliving.com/workshop.html. |
+| Voice | The home page's dry "we" voice, not the sibling site's "you" fragments. |
+| Facts | "In the room" and "You leave with" draw only on the old class agendas. The line about a "dramatically better understanding" is Tom's wording. Draft headlines are for the owners to rewrite. |
+| Art of Agile Living | The Training card and the foundations card on /work use the sibling site's line, "Sticky notes. A wall. Twenty minutes a day." The card also links to the book. |
+| Left out | The sibling page's AI "why now" section, its testimonials, and anything that sounds like a results claim. |

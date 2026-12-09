@@ -113,7 +113,7 @@ export const FOUNDATIONS = [
   { title: 'Scrum Foundations', copy: 'The values, roles, events and artifacts, taught by people who have run real teams with them.', link: { href: '/training/scrum-foundations/', label: 'The details.' } },
   {
     title: 'The Art of Agile Living',
-    copy: 'Two hours. Agile for one person and one wall.',
+    copy: 'Two hours. Sticky notes, a wall and twenty minutes a day.',
     link: { href: 'https://www.artofagileliving.com/workshop.html', label: 'It has its own site.' },
   },
 ];
