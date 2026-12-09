@@ -15,7 +15,7 @@ export const NAV = [
   { href: '/#projects', label: 'Projects', id: 'projects' },
   { href: '/training/', label: 'Training', id: 'training' },
   { href: '/work/', label: 'Work with us', id: 'work' },
-  { href: '/work/#speaking', label: 'Speaking', id: 'speaking' },
+  { href: '/speaking/', label: 'Speaking', id: 'speaking' },
   { href: '/people/', label: 'The three of us', id: 'people' },
 ];
 
@@ -129,7 +129,6 @@ export const TALKS = [
   { title: 'The Art of Agile Living', who: 'Helene Gidley and Tom Meloche' },
   { title: 'Ceremony, the forgotten art of leadership', who: 'Tom Meloche' },
   { title: 'Billion Dollar Agile', who: 'Tom Meloche, on coaching inside a company that spends over $10 billion a year on software.' },
-  { title: "[HELENE'S TALKS] and [TOM B.'S TALKS]", who: '[Titles to confirm with each of them.]' },
 ];
 
 export const PEOPLE = [

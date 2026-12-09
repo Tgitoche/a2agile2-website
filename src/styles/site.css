@@ -183,3 +183,4 @@ a:hover { color: var(--ink); }
 .card--photo img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 0; }
 .card--photo .card__text { padding: 24px 28px 28px; display: flex; flex-direction: column; gap: 10px; }
 .photos { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); }
+.talk-thumb { display: block; width: 100%; max-width: 220px; height: auto; border-radius: 10px; border: 1px solid var(--line); }

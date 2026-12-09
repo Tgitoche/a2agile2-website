@@ -92,3 +92,7 @@ Ten images from the Wix backup (`media/`, taken from the old class pages) are on
 ## 9 December 2026 (Tom Meloche): the two Toms are always fully named
 
 Wherever contact details or names appear, it is "Tom Meloche" and "Tom Bellinson," never "Tom M.", "Tom B." or "Tom" alone. Contact lists show each person's name beside their address. Tom Bellinson's address, TBellinson@A2Agile.com, comes from the booking calendar code in the Intentional Culture site; his BeIntentional.biz pages list only the shared info@beintentional.biz and (734) 355-0983. **Tom Bellinson to confirm the address.** The contact form now opens an email addressed to all three. The personal Gmail address in the same code is not used.
+
+## 9 December 2026 (Tom Meloche): Speaking page
+
+A Speaking page at /speaking/ carries the eleven talks from the old Keynotes & Presentations page, with their descriptions rewritten from "I" to "we" and the guarantee and "free" wording dropped. Helene Gidley is listed on The Art of Agile Living and There Is a Book in You!. "Winning the Agile Certification Game" is not carried over (certification language). The old Keynotes address redirects here. The placeholder row for Helene's and Tom Bellinson's talks is removed; Tom Bellinson's talks are still to come. **Confirm who presents each talk.** The old page was Tom Meloche's alone.

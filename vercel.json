@@ -9,7 +9,7 @@
     { "source": "/scrum-foundations-workshop", "destination": "/training/scrum-foundations/", "permanent": false },
     { "source": "/copy-of-scrum-foundations-workshop", "destination": "/training/kanban-foundations/", "permanent": false },
     { "source": "/scrum-certification-workshop", "destination": "/training/scrum-foundations/", "permanent": false },
-    { "source": "/keynotes-and-presentations", "destination": "/work/#speaking", "permanent": false },
+    { "source": "/keynotes-and-presentations", "destination": "/speaking/", "permanent": false },
     { "source": "/art-of-agile-living-program", "destination": "https://www.artofagileliving.com/workshop.html", "permanent": false },
     { "source": "/personal-kanban-workshop", "destination": "https://www.artofagileliving.com/workshop.html", "permanent": false },
     { "source": "/agileliving", "destination": "https://www.artofagileliving.com", "permanent": false },
