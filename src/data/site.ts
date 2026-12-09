@@ -163,7 +163,7 @@ export const PEOPLE = [
     photo: '/assets/tom-bellinson.jpg',
     role: 'Co-founder of Intentional Culture. The other Tom.',
     bio: 'Spent decades inside software organizations watching what works and what quietly unravels, then writing down the difference. Usually the first to spot the structural problem everyone else is treating as a people problem.',
-    facts: ['Co-author, Wildly Successful!', 'Works with founders scaling past fifty people', '[ONE MORE FACT TOM B. WANTS HERE]'],
+    facts: ['Co-author, Wildly Successful!', 'Works with founders scaling past fifty people', 'Founded Integrated Microsystems, a systems integrator, in 1994'],
     ask: 'Ask Tom Bellinson about: culture, leadership and companies that grew faster than their habits.',
     link: { href: 'https://www.beintentional.biz', label: 'BeIntentional.biz' },
   },

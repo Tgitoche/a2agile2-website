@@ -96,3 +96,5 @@ Wherever contact details or names appear, it is "Tom Meloche" and "Tom Bellinson
 ## 9 December 2026 (Tom Meloche): Speaking page
 
 A Speaking page at /speaking/ carries the eleven talks from the old Keynotes & Presentations page, with their descriptions rewritten from "I" to "we" and the guarantee and "free" wording dropped. Helene Gidley is listed on The Art of Agile Living and There Is a Book in You!. "Winning the Agile Certification Game" is not carried over (certification language). The old Keynotes address redirects here. The placeholder row for Helene's and Tom Bellinson's talks is removed; Tom Bellinson's talks are still to come. **Confirm who presents each talk.** The old page was Tom Meloche's alone.
+
+Source for Tom Bellinson's third fact (founded Integrated Microsystems, a systems integrator, in 1994): `intentional-culture-site/src/articles/healthy-disrespect.html`. Tom Meloche approved it on 9 December 2026; Tom Bellinson to confirm.
