@@ -74,7 +74,6 @@ export const ALSO = [
   },
   { name: 'YouTube: A2Agile', href: 'https://www.youtube.com/@a2agile', note: 'The Art of Agile Living tutorials.' },
   { name: 'YouTube: Intentional Culture', href: 'https://www.youtube.com/@IntentionalCulture', note: 'The Intentional Culture videos.' },
-  { name: "[HELENE'S FAVORITE]", href: '', note: '[One line about it.]' },
   { name: "[TOM B.'S FAVORITE]", href: '', note: '[One line about it.]' },
 ];
 
