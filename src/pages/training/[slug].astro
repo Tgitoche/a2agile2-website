@@ -16,11 +16,16 @@ const ask = `/contact/?topic=${encodeURIComponent(w.topic).replace(/%20/g, '+')}
   description={`${w.name}: ${w.tagline} ${w.length}. From Helene Gidley and Tom Meloche at A2Agile.`}
   footNote="No prices and no schedule here either."
 >
-  <section class="wrap stack" style="--gap:20px; padding-block:56px 40px">
-    <p class="eyebrow"><a href="/training/">Training</a> &middot; {w.length}</p>
-    <h1 class="display--page">{w.name}</h1>
-    <p class="lede measure">{w.tagline}</p>
-    <div><a class="btn btn--blue" href={ask}>Ask about this workshop</a></div>
+  <section class="wrap split split--center" style="padding-block:56px 40px">
+    <div class="stack" style="--gap:20px">
+      <p class="eyebrow"><a href="/training/">Training</a> &middot; {w.length}</p>
+      <h1 class="display--page">{w.name}</h1>
+      <p class="lede measure">{w.tagline}</p>
+      <div><a class="btn btn--blue" href={ask}>Ask about this workshop</a></div>
+    </div>
+    <figure class="photo">
+      <img src={w.image.src} alt={w.image.alt} width="1400" height="1050" />
+    </figure>
   </section>
 
   <section class="band band--surface">
@@ -46,6 +51,19 @@ const ask = `/contact/?topic=${encodeURIComponent(w.topic).replace(/%20/g, '+')}
     </div>
   </section>
 
+  {
+    w.diagram && (
+      <section class="band">
+        <div class="wrap">
+          <figure class="photo measure" style="margin-inline:auto">
+            <img src={w.diagram.src} alt={w.diagram.alt} loading="lazy" style="border:0; background:#fff; padding:12px" />
+            <figcaption>{w.diagram.caption}</figcaption>
+          </figure>
+        </div>
+      </section>
+    )
+  }
+
   <section class="band">
     <div class="wrap stack" style="--gap:28px">
       <h2 class="title--sm title">{w.topicsTitle}</h2>
@@ -61,6 +79,20 @@ const ask = `/contact/?topic=${encodeURIComponent(w.topic).replace(/%20/g, '+')}
       </div>
     </div>
   </section>
+
+  {
+    w.photos && (
+      <section class="band" style="padding-block:0 80px">
+        <div class="wrap photos">
+          {w.photos.map((p) => (
+            <figure class="photo">
+              <img src={p.src} alt={p.alt} loading="lazy" width="1400" height="1050" />
+            </figure>
+          ))}
+        </div>
+      </section>
+    )
+  }
 
   {
     w.quotes && (

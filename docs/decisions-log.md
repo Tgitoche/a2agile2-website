@@ -74,3 +74,7 @@ Invented jokes. Keep, rewrite or cut freely: "we are not sending flowers," "Most
 | Events | No events page. Lean Coffee and the free events stay off. |
 | Contact | Every workshop button goes to the general contact page with the topic filled in. |
 | Free talks | Stay on the Speaking list. The old Keynotes page had twelve; the site shows five. |
+
+## 9 December 2026 (Tom Meloche): photos on the Training pages
+
+Ten images from the Wix backup (`media/`, taken from the old class pages) are on the Training pages, resized to 1400 pixels wide. Class photos show students and Tom Meloche; the Value Cycle and development cycle diagrams are the old A2Agile art. Not used: the headshots, the Joy, Inc. book cover, the stock-people cutouts and the low-resolution table photo.

@@ -18,12 +18,23 @@ export interface Workshop {
   history?: { title: string; body: string[] };
   quotes?: { text: string; by: string }[];
   topic: string; // pre-selects the subject on the contact form
+  image: Img; // card and top of the page
+  photos?: Img[]; // more photos from real classes
+  diagram?: Img & { caption: string };
+}
+
+export interface Img {
+  src: string;
+  alt: string;
 }
 
 export const WORKSHOPS: Workshop[] = [
   {
     slug: 'product-owner',
-    name: 'Product Owner Workshop',
+
+    image: { src: '/assets/training/class-product-owner-personas.jpg', alt: 'Tom Meloche presenting example personas on a wall screen to a class' },
+    photos: [{ src: '/assets/training/class-product-owner-group.jpg', alt: 'A Product Owner class gathered for a group photo around tables covered in sticky notes' }],
+    diagram: { src: '/assets/training/diagram-value-cycle.jpg', alt: 'The Value Cycle: vision, value stream map, persona map and story map joined in a loop', caption: 'The Value Cycle, the loop the workshop is built around.' },    name: 'Product Owner Workshop',
     tagline: 'The Value Cycle secret. Creating products that rock.',
     length: 'Three days, live',
     blurb:
@@ -92,7 +103,8 @@ export const WORKSHOPS: Workshop[] = [
   },
   {
     slug: 'agile-foundations',
-    name: 'Agile Foundations Workshop',
+
+    image: { src: '/assets/training/class-agile-foundations-wall.jpg', alt: 'Students at a long table and two people at a wall covered in sticky notes during an Agile class' },    name: 'Agile Foundations Workshop',
     tagline: 'The heart of Agile.',
     length: 'Six hours, live or remote',
     blurb: 'Wrongness, feedback, ceremony and the value cycle. The mindset first, then a way to use it at work and at home.',
@@ -144,7 +156,13 @@ export const WORKSHOPS: Workshop[] = [
   },
   {
     slug: 'scrum-foundations',
-    name: 'Scrum Foundations Workshop',
+
+    image: { src: '/assets/training/class-scrum-simulation.jpg', alt: 'Students standing around a table of building blocks in front of a wall of sticky notes during the Scrum simulation' },
+    photos: [
+      { src: '/assets/training/class-scrum-cards.jpg', alt: 'Students beside a wall of Scrum term cards: Scrum Team, Daily Scrum, Sprint Backlog and more' },
+      { src: '/assets/training/class-scrum-lego.jpg', alt: 'Students building with colored blocks on a whiteboard during a Scrum exercise' },
+    ],
+    diagram: { src: '/assets/training/diagram-development-cycle.jpg', alt: 'The development cycle: product backlog, sprint backlog, sprint, daily Scrum, sprint review, sprint retro and increment', caption: 'The development cycle, from product backlog to increment.' },    name: 'Scrum Foundations Workshop',
     tagline: 'The Scrum experience.',
     length: 'Six hours, hands-on',
     blurb: 'The values, roles, events and artifacts, taught by people who have run real teams with them. A simulation first, then the theory.',
@@ -190,7 +208,8 @@ export const WORKSHOPS: Workshop[] = [
   },
   {
     slug: 'kanban-foundations',
-    name: 'Kanban Foundations Workshop',
+
+    image: { src: '/assets/training/class-kanban-notes.jpg', alt: 'Students at a window covered in sticky notes during a Kanban exercise' },    name: 'Kanban Foundations Workshop',
     tagline: 'Simple productivity solutions.',
     length: 'Six hours, hands-on',
     blurb: 'See the work. Limit how much is in progress. Improve a little every week.',
