@@ -1,0 +1,54 @@
+---
+import Base from '../../layouts/Base.astro';
+import { WORKSHOPS, LINK_OUTS } from '../../data/training';
+---
+
+<Base
+  title="Training"
+  current="training"
+  description="The workshops Helene Gidley, Tom Meloche and Tom Bellinson built and taught: Product Owner, Agile, Scrum and Kanban Foundations, and the Art of Agile Living."
+  footNote="No prices and no schedule here either."
+>
+  <section class="wrap stack" style="--gap:20px; padding-block:56px 40px">
+    <p class="eyebrow">Training</p>
+    <h1 class="display--page">The classes we loved teaching.</h1>
+    <p class="lede measure">
+      These are the workshops we built over many years. We are mostly retired, so we do not run a public schedule.
+      Every so often we come out of retirement to teach one for friends, or for a team we would enjoy working with. Any
+      of them can be arranged privately for your organization.
+    </p>
+  </section>
+
+  <section class="band" style="padding-top:24px">
+    <div class="wrap stack" style="--gap:28px">
+      <div class="grid" style="--min:320px">
+        {
+          WORKSHOPS.map((w) => (
+            <a class="card card--line card--big" href={`/training/${w.slug}/`} style="text-decoration:none; color:inherit">
+              <p class="eyebrow">{w.length}</p>
+              <h2 style="font-size:28px; line-height:1.15">{w.name}</h2>
+              <p class="strong">{w.tagline}</p>
+              <p>{w.blurb}</p>
+              <p class="strong">See the workshop</p>
+            </a>
+          ))
+        }
+        {
+          LINK_OUTS.map((l) => (
+            <div class="card card--line card--big">
+              <p class="eyebrow">{l.length}</p>
+              <h2 style="font-size:28px; line-height:1.15">{l.name}</h2>
+              <p>{l.blurb}</p>
+              <p><a class="strong" href={l.href}>{l.label}</a></p>
+            </div>
+          ))
+        }
+      </div>
+      <p class="measure">
+        Looking for a talk instead? Those are on the <a class="strong" href="/work/#speaking">speaking</a> list. Looking for
+        coaching or mentoring? That is on <a class="strong" href="/work/">Work with us</a>.
+      </p>
+      <div><a class="btn btn--blue" href="/contact/?topic=A+foundations+class">Ask about a workshop</a></div>
+    </div>
+  </section>
+</Base>

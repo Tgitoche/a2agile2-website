@@ -61,3 +61,16 @@ Invented jokes. Keep, rewrite or cut freely: "we are not sending flowers," "Most
 - BeIntentional.biz says the two Toms founded A2Agile. Every other source says Tom Meloche and Helene Gidley, in 2018. This site follows the second.
 - The privacy page is a draft.
 - Whether Wix still allows DNS edits with no paid site plan. Confirm before cancelling the plan.
+
+## 9 December 2026 (Tom Meloche): Training returns
+
+| Topic | Decision |
+|---|---|
+| Training | A Training page in the navigation, with one detail page per workshop: Product Owner, Agile Foundations, Scrum Foundations, Kanban Foundations. Words live in `src/data/training.ts`. |
+| Prices | None. Paid and free are not labeled. Everything is arranged by conversation. |
+| Exam prep | Allowed, in a historical note only ("nobody would take an exam today unless an employer required it"). This relaxes the hard rule in `AGENTS.md` for those notes. PDUs are not mentioned. |
+| Scrum Certification | No page of its own. Its history sits on the Scrum Foundations page. Its old address redirects there. |
+| Art of Agile Living | Links out to artofagileliving.com. |
+| Events | No events page. Lean Coffee and the free events stay off. |
+| Contact | Every workshop button goes to the general contact page with the topic filled in. |
+| Free talks | Stay on the Speaking list. The old Keynotes page had twelve; the site shows five. |

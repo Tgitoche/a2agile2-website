@@ -13,6 +13,7 @@ export const SITE = {
 
 export const NAV = [
   { href: '/#projects', label: 'Projects', id: 'projects' },
+  { href: '/training/', label: 'Training', id: 'training' },
   { href: '/work/', label: 'Work with us', id: 'work' },
   { href: '/work/#speaking', label: 'Speaking', id: 'speaking' },
   { href: '/people/', label: 'The three of us', id: 'people' },
@@ -107,9 +108,9 @@ export const MENTORING = [
 ];
 
 export const FOUNDATIONS = [
-  { title: 'Agile Foundations', copy: 'Six hours on the heart of it: wrongness, feedback, ceremony and the value cycle.' },
-  { title: 'Kanban Foundations', copy: 'See the work. Limit how much is in progress. Improve a little every week.' },
-  { title: 'Scrum Foundations', copy: 'The values, roles, events and artifacts, taught by people who have run real teams with them.' },
+  { title: 'Agile Foundations', copy: 'Six hours on the heart of it: wrongness, feedback, ceremony and the value cycle.', link: { href: '/training/agile-foundations/', label: 'The details.' } },
+  { title: 'Kanban Foundations', copy: 'See the work. Limit how much is in progress. Improve a little every week.', link: { href: '/training/kanban-foundations/', label: 'The details.' } },
+  { title: 'Scrum Foundations', copy: 'The values, roles, events and artifacts, taught by people who have run real teams with them.', link: { href: '/training/scrum-foundations/', label: 'The details.' } },
   {
     title: 'The Art of Agile Living',
     copy: 'Two hours. Agile for one person and one wall.',

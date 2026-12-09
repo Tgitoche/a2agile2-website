@@ -18,7 +18,7 @@ A2Agile is a shared name, not a company. It belongs to three mostly retired frie
 - **Never invent a fact, a client, a quotation or a credential.** Every claim has a source in `docs/decisions-log.md`. If you cannot source it, put it in `[BRACKETS]` as a question.
 - **Every joke sits on a fact, and points at the three owners.** Never at clients or readers. The jokes on the site are drafts the owners may rewrite.
 - **No prices. No schedule. No shopping cart.** Everything is arranged by conversation.
-- **No certification, exam-prep or PDU language. No ROI claim or guarantee.**
+- **No certification, exam-prep or PDU language, except in the dated "note from the old days" on the workshop pages (decided 9 December 2026). No ROI claim or guarantee.**
 - **Say "we."** Never "A2Agile Inc." or "A2Agile LLC." There is no entity.
 - **Only the nine colors** at the top of `src/styles/site.css`. Only two typefaces: Young Serif and Source Sans 3.
 - **No tracking.** No analytics, cookies or third-party scripts unless the owners decide it and `privacy.astro` is changed in the same commit.

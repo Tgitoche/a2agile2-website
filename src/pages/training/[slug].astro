@@ -1,0 +1,100 @@
+---
+import Base from '../../layouts/Base.astro';
+import { WORKSHOPS } from '../../data/training';
+
+export function getStaticPaths() {
+  return WORKSHOPS.map((w) => ({ params: { slug: w.slug }, props: { w } }));
+}
+
+const { w } = Astro.props;
+const ask = `/contact/?topic=${encodeURIComponent(w.topic).replace(/%20/g, '+')}`;
+---
+
+<Base
+  title={w.name}
+  current="training"
+  description={`${w.name}: ${w.tagline} ${w.length}. From Helene Gidley and Tom Meloche at A2Agile.`}
+  footNote="No prices and no schedule here either."
+>
+  <section class="wrap stack" style="--gap:20px; padding-block:56px 40px">
+    <p class="eyebrow"><a href="/training/">Training</a> &middot; {w.length}</p>
+    <h1 class="display--page">{w.name}</h1>
+    <p class="lede measure">{w.tagline}</p>
+    <div><a class="btn btn--blue" href={ask}>Ask about this workshop</a></div>
+  </section>
+
+  <section class="band band--surface">
+    <div class="wrap split">
+      <div class="stack measure" style="--gap:16px">
+        {w.intro.map((p) => <p>{p}</p>)}
+        {w.prerequisite && <p class="strong">{w.prerequisite}</p>}
+      </div>
+      <div class="stack" style="--gap:12px">
+        <h2 style="font-size:26px">Who it is for</h2>
+        <ul>{w.who.map((x) => <li>{x}</li>)}</ul>
+        <h2 style="font-size:26px; margin-top:12px">Format</h2>
+        <ul>{w.format.map((x) => <li>{x}</li>)}</ul>
+        {
+          w.brought && (
+            <>
+              <h2 style="font-size:26px; margin-top:12px">What students took home</h2>
+              <ul>{w.brought.map((x) => <li>{x}</li>)}</ul>
+            </>
+          )
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap stack" style="--gap:28px">
+      <h2 class="title--sm title">{w.topicsTitle}</h2>
+      <div class="grid" style="--min:300px">
+        {
+          w.topics.map((t) => (
+            <div class="card card--line" style="padding:24px">
+              <h3 style="font-size:22px">{t.title}</h3>
+              {t.items.length > 0 && <ul>{t.items.map((i) => <li>{i}</li>)}</ul>}
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  {
+    w.quotes && (
+      <section class="band band--maize">
+        <div class="wrap stack" style="--gap:24px">
+          {w.quotes.map((q) => (
+            <blockquote class="stack measure" style="--gap:8px; margin:0">
+              <p class="lede">&ldquo;{q.text}&rdquo;</p>
+              <p class="strong">{q.by}</p>
+            </blockquote>
+          ))}
+        </div>
+      </section>
+    )
+  }
+
+  {
+    w.history && (
+      <section class="band band--surface">
+        <div class="wrap stack measure" style="--gap:14px">
+          <h2 style="font-size:26px">{w.history.title}</h2>
+          {w.history.body.map((p) => <p>{p}</p>)}
+        </div>
+      </section>
+    )
+  }
+
+  <section class="band">
+    <div class="wrap stack" style="--gap:16px">
+      <p class="measure">Taught by Tom Meloche and Helene Gidley. They arrange these by conversation.</p>
+      <div class="split" style="gap:16px; flex-wrap:wrap">
+        <a class="btn btn--blue" href={ask} style="flex:0 0 auto">Ask about this workshop</a>
+        <a class="btn btn--line" href="/training/" style="flex:0 0 auto">All the workshops</a>
+      </div>
+    </div>
+  </section>
+</Base>
