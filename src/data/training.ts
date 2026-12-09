@@ -109,7 +109,7 @@ export const WORKSHOPS: Workshop[] = [
     quotes: [
       {
         text: 'I have attended, leveraged, and licensed training from Thomas Meloche for over 15 years across three different companies in three different industries. Thousands of my staff and co-workers have benefited from his training. It is always an immersive experience where one learns by doing and receives immediate, actionable feedback - the only type of training I endorse.',
-        by: 'Heidi J. Musser, CIO, USAA [CONFIRM CURRENT TITLE]',
+        by: 'Heidi J. Musser, CIO, USAA, at the time',
       },
     ],
     history: {
