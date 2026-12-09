@@ -142,7 +142,7 @@ export const PEOPLE = [
     facts: [
       'Co-author, The Art of Agile Living',
       'Founded the Agile Groupies meetup in 2008',
-      "Took Tom's first Agile class in 2002 and has been improving it since",
+      "Took Tom Meloche's first Agile class in 2002 and has been improving it since",
     ],
     ask: 'Ask Helene about: personal and team productivity, remote work, coaching coaches. [CONFIRM]',
     link: { href: 'mailto:Helene@A2Agile.com', label: 'Helene@A2Agile.com' },
