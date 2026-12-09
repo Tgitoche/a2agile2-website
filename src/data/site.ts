@@ -72,7 +72,8 @@ export const ALSO = [
     href: 'https://www.meetup.com/agile-groupies/',
     note: 'The meetup Helene founded in 2008. It still meets, occasionally.',
   },
-  { name: '[YOUTUBE CHANNEL LINK]', href: '', note: 'The Art of Agile Living tutorials and the Intentional Culture videos.' },
+  { name: 'YouTube: A2Agile', href: 'https://www.youtube.com/@a2agile', note: 'The Art of Agile Living tutorials.' },
+  { name: 'YouTube: Intentional Culture', href: 'https://www.youtube.com/@IntentionalCulture', note: 'The Intentional Culture videos.' },
   { name: "[HELENE'S FAVORITE]", href: '', note: '[One line about it.]' },
   { name: "[TOM B.'S FAVORITE]", href: '', note: '[One line about it.]' },
 ];
