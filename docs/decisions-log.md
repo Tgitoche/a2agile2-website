@@ -102,3 +102,7 @@ Source for Tom Bellinson's third fact (founded Integrated Microsystems, a system
 ## 9 December 2026 (Tom Meloche): clients
 
 The home page names twenty organizations: the nineteen on TomMeloche.com plus T-Mobile (from the Art of Agile Living author bio). Tom Meloche approved publishing them. They are his engagements. Helene Gidley and Tom Bellinson can add theirs. "Coca-Cola" is the short form of Coca-Cola Enterprises.
+
+## 9 December 2026 (Tom Meloche): draft mode off
+
+`DRAFT` is `false`. The yellow banner and the noindex tag are gone. The site waits at its Vercel address until a2agile.com is repointed.

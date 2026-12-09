@@ -3,7 +3,7 @@
 
 // While true: every page shows the draft banner and asks search engines not to list it.
 // Set to false on the day a2agile.com points at this site.
-export const DRAFT = true;
+export const DRAFT = false;
 
 export const SITE = {
   title: 'A2Agile | Embrace change',
